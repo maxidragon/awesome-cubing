@@ -1,0 +1,10 @@
+{
+  "ignorePatterns": [
+    { "pattern": "^https://awesome.re" },
+    { "pattern": "^https://mirrors.creativecommons.org" }
+  ],
+  "retryOn429": true,
+  "retryCount": 3,
+  "timeout": "20s",
+  "aliveStatusCodes": [200, 206, 301, 302, 403, 429]
+}

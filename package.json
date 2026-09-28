@@ -1,0 +1,13 @@
+{
+  "name": "awesome-cubing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Curated software, libraries, data and hardware for speedcubing and the World Cube Association.",
+  "scripts": {
+    "lint": "awesome-lint"
+  },
+  "devDependencies": {
+    "awesome-lint": "^0.19.1"
+  },
+  "license": "CC0-1.0"
+}
