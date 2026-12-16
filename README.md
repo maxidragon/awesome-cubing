@@ -292,6 +292,7 @@ Everything a cuber or a cubing developer might want to build on: the official WC
 - [J Perm](https://jperm.net) - Free algorithm sheets and tutorials that most modern cubers learn from.
 - [CubeSkills](https://www.cubeskills.com) - Feliks Zemdegs's tutorials and algorithm resources, much of it free.
 - [Ruwix](https://ruwix.com) - Reference on notation, puzzle types and solution methods.
+- [Pure Cube](https://rubik33.xyz) - Free interactive 3D tutorial that teaches the whole 3x3 cube with only 4 formulas, in 5 languages.
 - [List of open-source cubing software](https://www.speedsolving.com/threads/list-of-open-source-cubing-related-software.85759) - The long-running forum thread this list grew out of.
 
 ## Related Lists
