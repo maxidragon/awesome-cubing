@@ -1,7 +1,8 @@
 {
   "ignorePatterns": [
     { "pattern": "^https://awesome.re" },
-    { "pattern": "^https://mirrors.creativecommons.org" }
+    { "pattern": "^https://mirrors.creativecommons.org" },
+    { "pattern": "^https://jperm.net" }
   ],
   "retryOn429": true,
   "retryCount": 3,
