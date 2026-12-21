@@ -293,6 +293,7 @@ Everything a cuber or a cubing developer might want to build on: the official WC
 - [CubeSkills](https://www.cubeskills.com) - Feliks Zemdegs's tutorials and algorithm resources, much of it free.
 - [Ruwix](https://ruwix.com) - Reference on notation, puzzle types and solution methods.
 - [Pure Cube](https://rubik33.xyz) - Free interactive 3D tutorial that teaches the whole 3x3 cube with only 4 formulas, in 5 languages.
+- [Cubzor](https://www.cubzor.com) - Free camera and manual solver for 3x3, 2x2, Megaminx, Pyraminx and Skewb with a step-by-step 3D solution, plus a timer and a 3D practice cube, in 27 languages.
 - [List of open-source cubing software](https://www.speedsolving.com/threads/list-of-open-source-cubing-related-software.85759) - The long-running forum thread this list grew out of.
 
 ## Related Lists
