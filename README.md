@@ -90,6 +90,7 @@ Everything a cuber or a cubing developer might want to build on: the official WC
 - [Nexus Timer](https://github.com/bryanlundberg/NexusTimer) - Modern Next.js timer with per-cube statistics and public profiles (nexustimer.com). `TypeScript` · ⭐82.
 - [qqTimer](https://github.com/cubing/qqTimer) - Michael Gottlieb's minimal keyboard-driven timer, still the fastest thing to open in a browser tab. `JavaScript` · ⭐18.
 - [ChaoTimer](https://github.com/nijixuchao/ChaoTimer) - Web and mobile timer popular in the Chinese cubing community. · ⭐14.
+- [ZKT Timer](https://github.com/ibrhyyme/Zkt-Timer) - Timer with an algorithm trainer, smart-cube input, live rooms and WCA competition schedules (zktimer.app). `TypeScript` · ⭐4.
 - [Cubeast](https://www.cubeast.com) - Commercial smart-cube timer with move-by-move analytics and training insights. · closed source.
 
 ### Desktop and Terminal
